@@ -1,0 +1,241 @@
+/* body */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+}
+
+/* header */
+.header {
+  background: #0a2a66;
+  color: white;
+  text-align: center;
+  padding: 8px;
+  font-size: 24px;
+}
+
+/* grid layout */
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* left column (resume form) */
+.left {
+  background: white; /* removed blue */
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  display: flex;
+  justify-content: center;
+}
+
+/* right column */
+.right {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* form card */
+.form-card {
+  width: 100%;
+  max-width: 450px;
+}
+
+/* center only heading */
+.form-card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* form row */
+.form-row {
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+/* labels */
+.form-row label {
+  font-weight: normal;
+  color: #333;
+  text-align: left;
+  padding: 4px;
+  transition: 0.2s;
+}
+
+/* hover highlight label */
+.form-row label:hover {
+  background-color: #eef3ff;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* inputs */
+input, textarea {
+  width: 100%;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+/* input focus */
+input:focus, textarea:focus {
+  outline: none;
+  border-color: #0a2a66;
+  box-shadow: 0 0 5px rgba(10,42,102,0.3);
+}
+
+/* resume card */
+
+.preview-card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.resume-card {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 6px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+}
+
+/* Header */
+.resume-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.left-header h2 {
+  margin: 0;
+  font-size: 26px;
+  color: #2c3e50;
+}
+
+.right-header p {
+  margin: 3px 0;
+  color: #555;
+  font-size: 14px;
+}
+
+/* Section titles */
+.resume-card h3 {
+  margin-top: 20px;
+  margin-bottom: 8px;
+  color: #1f3c88;
+  border-bottom: 2px solid #1f3c88;
+  padding-bottom: 3px;
+  font-size: 18px;
+}
+
+/* Paragraph text */
+.resume-card p {
+  margin: 5px 0;
+  color: #333;
+  font-size: 14px;
+}
+
+/* Skills */
+.resume-card ul {
+  padding-left: 18px;
+}
+
+.resume-card li {
+  margin-bottom: 4px;
+  font-size: 14px;
+}
+
+/* Horizontal line */
+.resume-card hr {
+  border: none;
+  border-top: 1px solid #eee;
+  margin: 15px 0;
+}
+
+/* resume header */
+.resume-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.right-header {
+  text-align: right;
+}
+
+.right-header p {
+  margin: 0;
+}
+
+/* name styling */
+.name {
+  color: #0a2a66;
+  margin-bottom: 5px;
+}
+
+.email {
+  color: #2a5db0;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #ddd;
+  margin: 15px 0;
+}
+
+button {
+  background: #0a2a66;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: #163d8a;
+}
+
+button {
+  margin-right: 10px;
+}
+
+
+.load-section {
+  background-color: #f4f6fb;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  border: 1px solid #dcdcdc;
+}
+
+.load-section input {
+  padding: 8px;
+  margin-right: 10px;
+  width: 150px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.load-section button {
+  padding: 8px 14px;
+  background-color: #4a6cf7;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.load-section button:hover {
+  background-color: #354edb;
+}
