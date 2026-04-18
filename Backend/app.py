@@ -32,8 +32,11 @@ def create_resume():
 
     cursor.execute(query, values)
     db.commit()
+    resume_id = cursor.lastrowid
 
-    return jsonify({"message": "Resume saved successfully"})
+    return jsonify({"message": "Resume saved successfully",
+                    "id": resume_id
+                    })
 
 
 # GET - Fetch Resume by ID  -  Load Button

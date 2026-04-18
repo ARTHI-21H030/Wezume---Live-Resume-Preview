@@ -29,7 +29,7 @@ const saveResume = async () => {
     });
 
     const data = await response.json();
-    alert(data.message);
+    alert(`Saved! Your Resume ID is ${data.id}`);
   }
    catch (error) {
     console.error(error);
